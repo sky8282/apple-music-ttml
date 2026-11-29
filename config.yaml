@@ -1,0 +1,26 @@
+# ip:端口
+PORT: 0.0.0.0:8880
+
+# 如国内使用 Cloudflare workers 需开启代理
+SOCKS5_PROXY_ENABLED: false
+SOCKS5_PROXY: socks5h://192.168.1.5:6153
+
+# 账号区域
+STOREFRONT: cn
+
+# media-user-token
+MEDIA_USER_TOKEN: 
+
+# 网易云 MUSIC_U
+MUSIC_U: 
+
+# Cloudflare workers
+WORKER_NODES:
+- https://your-worker-1.workers.dev
+- https://your-worker-2.workers.dev
+- https://your-worker-3.workers.dev
+- https://your-worker-4.workers.dev
+
+# 自动获取
+developerToken: eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IldlYlBsYXlLaWQifQ.eyJpc3MiOiJBTVBXZWJQbGF5IiwiaWF0IjoxNzkzOTAwNzA4LCJleHAiOjE3OTk5NDg3MDgsInJvb3RfaHR0cHNfb3JpZ2luIjpbImFwcGxlLmNvbSJdfQ.7L-PYJHjO8PpFdhKS-OSkf_snyFvg5cq-JDERUs_N_UcUX9Vk0kf1WLatgDeEvhB_Arg1b5Tl-99G1v6hUwH0A
+developerTokenExpiresAt: 1795663344.820871
