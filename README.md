@@ -4,6 +4,7 @@
 * title= 曲目名
 * duration= 时长
 * songCount= 曲目数量
+* code=atmos 歌词偏移
 * headers= 翻译语言区域 ( 如: headers=cn )
 * 翻译利用算法增加了逐字时间轴
 * 当 Apple Music 歌词获取失败回退获取网易云歌词
@@ -14,7 +15,7 @@ cargo build --release
 ```
 ## 歌词 api
 ```text
-/rest/ttml.view?title={title}&artist={artist}&album={album}&duration={duration}
+/rest/ttml.view?title={title}&artist={artist}&album={album}&duration={duration}&code=atmos
 ```
 ## 专辑封面 api
 ```text
